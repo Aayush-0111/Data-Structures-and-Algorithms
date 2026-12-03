@@ -1,40 +1,23 @@
 class Solution {
 private:
-    bool bfs(int x, int y, vector<vector<int>>& grid, vector<vector<int>>& visited){
-        int m = grid.size(), n = grid[0].size();
-        queue<pair<int,int>> q;
-        int sum{0};
-        q.push({x,y});
-        visited[x][y] = 1;
-        int dirx[4] = {1,0,-1,0};
-        int diry[4] = {0,1,0,-1};
-        while(!q.empty()){
-            x = q.front().first;
-            y = q.front().second;
-            q.pop();
-            sum += grid[x][y];
-            for(int i{0}; i < 4; ++i){
-                int r{x + dirx[i]}, c{y + diry[i]};
-                if(r < 0 || r >= m || c < 0 || c >= n || visited[r][c] || !grid[r][c]) continue;
-                q.push({r,c});
-                visited[r][c] = 1;
-            }
-        }
-        return sum;
+    void dfs(vector<vector<char>>& grid, int i, int j){
+        if(i < 0 || j < 0 || i >= grid.size() || j >= grid[0].size() || grid[i][j] == '0') return;
+        grid[i][j] = '0';
+        dfs(grid, i+1, j);
+        dfs(grid, i-1, j);
+        dfs(grid, i, j+1);
+        dfs(grid, i, j-1);
     }
 public:
     int numIslands(vector<vector<char>>& grid) {
-        int m = grid.size(), n = grid[0].size();
-        int ans{0};
-        vector<vector<int>> visited(m, vector<int>(n,0));
-        vector<vector<int>> grid2(m, vector<int>(n,0));
-        for(int i{0}; i < m; ++i){
-            for(int j{0}; j < n; ++j){
-                grid2[i][j] = grid[i][j] - '0';
+        int n = grid.size(), m = grid[0].size(), ans{0};
+        for(int i{0}; i < n; ++i){
+            for(int j{0}; j < m; ++j){
+                if(grid[i][j] == '1'){
+                    ++ans;
+                    dfs(grid,i,j);
+                }
             }
-        }
-        for(int i{0}; i < m; ++i){
-            for(int j{0}; j < n; ++j) if(!visited[i][j] && grid2[i][j] && bfs(i,j,grid2,visited)) ++ans;
         }
         return ans;
     }
