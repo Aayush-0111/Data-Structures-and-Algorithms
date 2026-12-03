@@ -19,6 +19,7 @@
 | [0088-merge-sorted-array](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0090-subsets-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0130-surrounded-regions](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0130-surrounded-regions) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0200-number-of-islands](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0200-number-of-islands) |
@@ -613,6 +614,7 @@
 |  |
 | ------- |
 | [0110-balanced-binary-tree](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0110-balanced-binary-tree) |
+| [0130-surrounded-regions](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0200-number-of-islands) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1202-smallest-string-with-swaps](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/1202-smallest-string-with-swaps) |
@@ -811,6 +813,7 @@
 | [0036-valid-sudoku](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0048-rotate-image) |
+| [0130-surrounded-regions](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0200-number-of-islands) |
 | [0498-diagonal-traverse](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0498-diagonal-traverse) |
 | [0835-image-overlap](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0835-image-overlap) |
@@ -846,6 +849,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0200-number-of-islands) |
 | [1061-lexicographically-smallest-equivalent-string](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/1061-lexicographically-smallest-equivalent-string) |
 | [1202-smallest-string-with-swaps](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/1202-smallest-string-with-swaps) |
@@ -895,6 +899,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0200-number-of-islands) |
 | [0301-remove-invalid-parentheses](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0301-remove-invalid-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/1202-smallest-string-with-swaps) |
