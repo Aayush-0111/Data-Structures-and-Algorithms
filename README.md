@@ -175,6 +175,7 @@
 | ------- |
 | [0047-permutations-ii](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0047-permutations-ii) |
 | [0088-merge-sorted-array](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0088-merge-sorted-array) |
+| [0295-find-median-from-data-stream](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0295-find-median-from-data-stream) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0628-maximum-product-of-three-numbers) |
 | [0869-reordered-power-of-2](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0869-reordered-power-of-2) |
 | [0870-advantage-shuffle](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0870-advantage-shuffle) |
@@ -363,6 +364,7 @@
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0023-merge-k-sorted-lists) |
 | [0264-ugly-number-ii](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0264-ugly-number-ii) |
+| [0295-find-median-from-data-stream](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0295-find-median-from-data-stream) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3013-divide-an-array-into-subarrays-with-minimum-cost-ii](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/3013-divide-an-array-into-subarrays-with-minimum-cost-ii) |
@@ -786,6 +788,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0142-linked-list-cycle-ii) |
 | [0234-palindrome-linked-list](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0234-palindrome-linked-list) |
 | [0287-find-the-duplicate-number](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0287-find-the-duplicate-number) |
+| [0295-find-median-from-data-stream](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0295-find-median-from-data-stream) |
 | [0567-permutation-in-string](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0567-permutation-in-string) |
 | [0696-count-binary-substrings](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0696-count-binary-substrings) |
 | [0870-advantage-shuffle](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0870-advantage-shuffle) |
@@ -838,6 +841,7 @@
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0155-min-stack) |
+| [0295-find-median-from-data-stream](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0295-find-median-from-data-stream) |
 | [0303-range-sum-query-immutable](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0303-range-sum-query-immutable) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0380-insert-delete-getrandom-o1) |
 | [0384-shuffle-an-array](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0384-shuffle-an-array) |
@@ -883,6 +887,7 @@
 ## Data Stream
 |  |
 | ------- |
+| [0295-find-median-from-data-stream](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0295-find-median-from-data-stream) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/1352-product-of-the-last-k-numbers) |
 ## Trie
