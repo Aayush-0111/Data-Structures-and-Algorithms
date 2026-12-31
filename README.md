@@ -1038,6 +1038,7 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/Aayush-0111/Data-Structures-and-Algorithms/tree/master/1791-find-center-of-star-graph) |
 ## Topological Sort
 |  |
 | ------- |
